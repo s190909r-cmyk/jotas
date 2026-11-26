@@ -1,0 +1,6 @@
+{
+  "name": "Sonora Asunción — Tiendas, Estudios y Escuelas de Música",
+  "description": "Catálogo interactivo en tiempo real de tiendas de instrumentos musicales, estudios de grabación y escuelas de música en Asunción, Paraguay, con mapa OpenStreetMap conectado a Google Maps, base de datos Supabase y asistente con Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
